@@ -1,1 +1,10 @@
 Welcome to the wiki for our FES Device for Drop Foot. This wiki will describe in detail the ins and outs of this project. Click on one of the following links to proceed:
+1. [Motivation](https://github.com/firephyz/ASA/wiki/1.-Motivation)
+2. [The micro controller & chips](https://github.com/firephyz/ASA/wiki/2.-The-micro-controller-&-chips)
+3. [Windows & Android Applications](https://github.com/firephyz/ASA/wiki/3.-Windows-&-Android-Applications)
+4. [Materials Needed](https://github.com/firephyz/ASA/wiki/4.-Materials-Needed)
+5. [How it Works](https://github.com/firephyz/ASA/wiki/5.-How-it-Works)
+6. [Alternatives Analysis](https://github.com/firephyz/ASA/wiki/6.-Alternatives-Analysis)
+7. [Added Value](https://github.com/firephyz/ASA/wiki/7.-Added-Value)
+8. [Key Contributions](https://github.com/firephyz/ASA/wiki/8.-Key-Contributions)
+9. [Demo, Poster Presentation, Future Work and Works Cited](https://github.com/firephyz/ASA/wiki/9.-Demo,-Poster-Presentation-and-Future-Work)
